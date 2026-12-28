@@ -1,0 +1,23 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node init && node src/index.js",
+    "dev": "node init && node --watch src/index.js"
+  },
+  "dependencies": {
+    "archiver": "*",
+    "axios": "*",
+    "cheerio": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "multer": "*",
+    "pg": "^8.11.0",
+    "@aws-sdk/client-s3": "^3.500.0",
+    "playwright": "*",
+    "playwright-extra": "*",
+    "puppeteer-extra-plugin-stealth": "*"
+  }
+}
